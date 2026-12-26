@@ -1,0 +1,11 @@
+CLI-Anything-SAP-GUI
+Copyright CLI-Anything-SAP-GUI contributors
+
+This independent project is not affiliated with or endorsed by SAP SE.
+SAP and SAP GUI are trademarks or registered trademarks of SAP SE or its
+affiliates. SAP GUI is a separate prerequisite and is not redistributed.
+
+The unmodified cli_anything/sap_gui/utils/repl_skin.py is from HKUDS/CLI-Anything,
+distributed under the Apache License, Version 2.0.
+https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/cli-anything-plugin/repl_skin.py
+Git blob bc1fb6d1d93fe6f46f97e8a0cd512ddc4371ad25.

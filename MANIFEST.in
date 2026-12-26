@@ -1,0 +1,10 @@
+include LICENSE NOTICE README.md SAP-GUI.md SECURITY.md CHANGELOG.md CONTRIBUTING.md TEST.md
+include skills/cli-anything-sap-gui/SKILL.md
+include cli_anything/sap_gui/tests/TEST.md
+include cli_anything/sap_gui/tests/test_core.py
+include cli_anything/sap_gui/tests/test_full_e2e.py
+include poc/probe.py poc/test_probe.py poc/requirements.txt
+include tools/check_release.py
+global-exclude *.csv *.tsv *.json *.jsonl *.log *.py[cod] .env* .sap-export-*
+prune exports
+prune .release
